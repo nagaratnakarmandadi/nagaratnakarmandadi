@@ -1,34 +1,135 @@
-## Hi there 👋
+<!-- ========================================================= -->
+<!--                 NAGARATNAKAR MANDADI                     -->
+<!--        JAVA FULL STACK DEVELOPER | SOFTWARE ENGINEER      -->
+<!-- ========================================================= -->
 
-<!--
-**nagaratnakarmandadi/nagaratnakarmandadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:111827,78:312E81,100:0D1117&text=NAGARATNAKAR%20MANDADI&fontColor=F8FAFC&fontSize=44&fontAlignY=35&desc=JAVA%20FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descColor=A5B4FC&descAlignY=58&descSize=16&animation=fadeIn"
+    width="100%"
+  />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=900&lines=Java+%7C+Spring+Boot+%7C+REST+APIs;Backend+Engineering+%7C+Microservices;Spring+Security+%7C+JWT+%7C+JPA;Spring+AI+%7C+Ollama+%7C+RAG;Building+Scalable+%26+Production-Ready+Systems"
+    alt="Typing SVG"
+  />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# 💫 About Me:
-🤝 Looking to collaborate on: Java & Full Stack Web Projects  <br>🧠 Strong in: Data Structures & Algorithms  <br>🌱 Currently learning: Advanced Java, Spring Boot, SQL  <br>💬 Ask me about: Java, MySQL, Backend Development  <br>⚡ Fun fact: I enjoy solving coding challenges daily
+<br>
 
+<!-- ========================= BADGES ========================= -->
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nagaratnakar_mandadi) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nagaratnakar-mandadi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nagaratnakarmandadi@gmail.com) 
+<p align="center">
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=nagaratnakarmandadi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=nagaratnakarmandadi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=nagaratnakarmandadi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+  <img
+    src="https://img.shields.io/badge/B.Tech-2027-161B22?style=for-the-badge&logo=graduation-cap&logoColor=A5B4FC&labelColor=0D1117"
+  />
+
+  <img
+    src="https://img.shields.io/badge/Java%20Full%20Stack-Developer-161B22?style=for-the-badge&logo=openjdk&logoColor=67E8F9&labelColor=0D1117"
+  />
+
+  <img
+    src="https://img.shields.io/badge/Kakinada-India-161B22?style=for-the-badge&logo=googlemaps&logoColor=A5B4FC&labelColor=0D1117"
+  />
+
+</p>
+
+<!-- ======================= SOCIAL LINKS ====================== -->
+
+<p align="center">
+
+  <a href="https://my-portfolio-ten-phi-exl0etpy3z.vercel.app/">
+    <img
+      src="https://img.shields.io/badge/Portfolio-Visit-312E81?style=for-the-badge&logo=vercel&logoColor=FFFFFF"
+    />
+  </a>
+
+  <a href="https://www.linkedin.com/in/nagaratnakar-mandadi/">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=67E8F9"
+    />
+  </a>
+
+  <a href="mailto:nagaratnakarmandadi@gmail.com">
+    <img
+      src="https://img.shields.io/badge/Gmail-Contact-161B22?style=for-the-badge&logo=gmail&logoColor=67E8F9"
+    />
+  </a>
+
+  <a href="https://github.com/nagaratnakarmandadi">
+    <img
+      src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=A5B4FC"
+    />
+  </a>
+
+</p>
+
+<!-- ======================= PROFILE STATS ===================== -->
+
+<p align="center">
+
+  <img
+    src="https://komarev.com/ghpvc/?username=nagaratnakarmandadi&style=for-the-badge&color=312E81&label=PROFILE%20VIEWS"
+  />
+
+  <img
+    src="https://img.shields.io/github/followers/nagaratnakarmandadi?style=for-the-badge&color=312E81&labelColor=0D1117&label=FOLLOWERS"
+  />
+
+  <img
+    src="https://img.shields.io/github/stars/nagaratnakarmandadi?style=for-the-badge&color=312E81&labelColor=0D1117&label=STARS"
+  />
+
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=nagaratnakarmandadi&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# About Me
+
+I am **Nagaratnakar Mandadi**, a B.Tech student graduating in **2027**, focused on becoming a **Java Full Stack Developer and Software Engineer**.
+
+My primary engineering focus is the **Java and Spring ecosystem**, with hands-on experience in backend development, REST APIs, database integration, authentication, security, and full-stack application development.
+
+I am also expanding into **microservices, event-driven architecture and AI engineering**, with hands-on exploration of **Spring AI, Ollama and Retrieval-Augmented Generation (RAG)**.
+
+I prefer learning through implementation — designing systems, building focused projects, debugging real-world problems and continuously improving code quality, architecture and developer experience.
+
+### Engineering Focus
+
+| Area | Technologies |
+|---|---|
+| **Languages** | Java, JavaScript, Python, SQL |
+| **Backend** | Spring Boot, Spring MVC, Spring Data JPA, Hibernate, FastAPI |
+| **API & Security** | REST APIs, Spring Security, JWT |
+| **Architecture** | Microservices, Eureka, API Gateway, OpenFeign |
+| **Messaging** | Apache Kafka, Event-Driven Architecture |
+| **Databases** | MySQL, PostgreSQL, MongoDB |
+| **Frontend** | React, HTML, CSS, JavaScript, Bootstrap, Tailwind |
+| **AI Engineering** | Spring AI, Ollama, RAG, LangChain, FAISS |
+| **Tools** | Git, GitHub, Maven, Postman, IntelliJ IDEA, Eclipse, VS Code |
+
+### Product Engineering Mindset
+
+```text
+Problem Definition
+        ↓
+Requirements Analysis
+        ↓
+System Architecture
+        ↓
+Database & API Design
+        ↓
+Backend Implementation
+        ↓
+Security & Validation
+        ↓
+Frontend Integration
+        ↓
+Testing & Debugging
+        ↓
+Deployment
+        ↓
+Continuous Improvement
