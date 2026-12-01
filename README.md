@@ -1,41 +1,248 @@
-<!-- ===================== HEADER ===================== --> <div align="center"> <h1 align="center">Nagaratnakar Mandadi</h1> <p align="center"><strong>Java Full Stack Developer</strong> &nbsp;·&nbsp; Senior Developer, RCTS, IIIT Hyderabad</p> <p align="center">Backend-focused engineer building secure, scalable web applications with Java, Spring Boot and React.</p> <p align="center"> <a href="https://my-portfolio-ten-phi-exl0etpy3z.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0969DA?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/nagaratnakar-mandadi/"><img src="https://img.shields.io/badge/LinkedIn-0969DA?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://github.com/nagaratnakarmandadi"><img src="https://img.shields.io/badge/GitHub-0969DA?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a> <a href="mailto:nagaratnakarmandadi@gmail.com"><img src="https://img.shields.io/badge/Email-0969DA?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a> <!-- RESUME: once your resume is hosted, uncomment the line below and paste your link in place of YOUR_RESUME_URL <a href="YOUR_RESUME_URL"><img src="https://img.shields.io/badge/Resume-0969DA?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume"/></a> --> </p> <table align="center"> <tr><td><strong>Focus</strong></td><td>Backend development, REST APIs, scalable application design</td></tr> <tr><td><strong>Core stack</strong></td><td>Java · Spring Boot · Spring Security · Hibernate · MySQL · React</td></tr> <tr><td><strong>Currently</strong></td><td>Senior Developer at RCTS, IIIT Hyderabad; deepening Spring Boot microservices, DSA and system design</td></tr> <tr><td><strong>Education</strong></td><td>B.Tech CSE (AI &amp; DS), Kakinada Institute of Engineering and Technology (2023 – 2027)</td></tr> <tr><td><strong>Location</strong></td><td>Kakinada, India</td></tr> <tr><td><strong>Open to</strong></td><td>Java Backend, Java Full Stack and Software Engineer roles</td></tr> </table> </div>
-<!-- ===================== ABOUT ===================== -->
-About
+\<!--   GitHub Profile README   Username: nagaratnakarmandadi   To activate: Save this file as README.md in the repository   named nagaratnakarmandadi. -->
 
-Java Full Stack Developer in the making, pursuing B.Tech in CSE (AI & DS). I build REST-driven web applications with Java, React.js, and MySQL, and I've worked on real project modules at RCTS, IIIT Hyderabad. I'm now focused on Spring Boot and backend architecture, aiming for a Java Backend or Software Engineer role at a leading product company.
+\<div align="center">
 
-Interests: Backend development, building scalable systems, open source
-Open to collaborate on: open-source projects, freelance work, research projects, startup ideas
-Fun fact: I run on Java and chai: if there's a bug at midnight, I'm probably the one still debugging it.
-<!-- ===================== TECH STACK ===================== -->
-Tech Stack
-<table> <tr> <td><strong>Languages</strong></td> <td> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/JavaScript-D4B106?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/> </td> </tr> <tr> <td><strong>Backend</strong></td> <td> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/> <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"/> <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-555555?style=flat-square&logo=express&logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/REST_APIs-0969DA?style=flat-square&logo=postman&logoColor=white" alt="REST APIs"/> <img src="https://img.shields.io/badge/JWT-555555?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/> </td> </tr> <tr> <td><strong>Frontend</strong></td> <td> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/> <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" alt="Thymeleaf"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"/> </td> </tr> <tr> <td><strong>Databases</strong></td> <td> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/> </td> </tr> <tr> <td><strong>Tools</strong></td> <td> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-555555?style=flat-square&logo=github&logoColor=white" alt="GitHub"/> <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Railway-555555?style=flat-square&logo=railway&logoColor=white" alt="Railway"/> <img src="https://img.shields.io/badge/Vercel-555555?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/> <img src="https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white" alt="Eclipse"/> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/> </td> </tr> </table>
-<!-- ===================== PROJECTS ===================== -->
-Featured Projects
-<table> <tr> <th align="left">Project</th> <th align="left">Overview</th> <th align="left">Tech Stack</th> <th align="left">Links</th> </tr> <tr> <td valign="top"><strong>AlumniBridge</strong><br/><sub>Alumni Engagement &amp; Career Networking Platform</sub></td> <td valign="top"> Full-stack platform connecting students, alumni and admins. <ul> <li>Role-based access (Student, Alumni, Admin)</li> <li>Alumni directory, job postings and application tracking</li> <li>Resume upload with secure download</li> <li>Real-time messaging, events with RSVP</li> <li>Email verification and password recovery</li> <li>Security: CSRF protection, password encryption, rate limiting</li> </ul> </td> <td valign="top">Java 21, Spring Boot 3.5, Spring Security, Spring Data JPA, Hibernate, Thymeleaf, Bootstrap, MySQL 8, Brevo Email API, Maven, Docker, Railway</td> <td valign="top"><a href="https://github.com/nagaratnakarmandadi/Alumni-Bridge">Code</a><br/><a href="https://alumni-bridge-production.up.railway.app/">Live demo</a></td> </tr> <tr> <td valign="top"><strong>HostelHub</strong><br/><sub>Hostel and Resource Management System<br/>Internship team project (5 members)</sub></td> <td valign="top"> Hostel management system covering students, rooms, allocation tracking and feedback, with secure authentication. <ul> <li><strong>My contribution:</strong> owned the Allocation Management module end to end (backend and frontend)</li> <li>Pending Requests and Vacated Rooms workflows</li> <li>All / Active / Vacated filters, integrated with the existing project workflow</li> </ul> </td> <td valign="top">React.js, Vite, Node.js, Express.js, MongoDB, Mongoose, JWT, bcrypt, REST APIs</td> <td valign="top"><a href="https://github.com/Bindusri2294/Hostel-and-resource-management-system">Code</a></td> </tr> <tr> <td valign="top"><strong>Personal Portfolio</strong></td> <td valign="top">Responsive portfolio showcasing projects, technical skills, internship experience and contact information.</td> <td valign="top">React.js, HTML5, CSS3, JavaScript, Vercel</td> <td valign="top"><a href="https://github.com/nagaratnakarmandadi/my-portfolio">Code</a><br/><a href="https://my-portfolio-ten-phi-exl0etpy3z.vercel.app/">Live site</a></td> </tr> </table>
-<!-- ===================== EXPERIENCE & ACHIEVEMENTS ===================== -->
-Experience & Achievements
-Senior Developer, RCTS, IIIT Hyderabad (Aug 2026 – Present), selected after completing the Junior Developer internship
-Junior Developer Intern (Dev Stack), RCTS, IIIT Hyderabad (Aug – Nov 2025 and Feb – Apr 2026): worked on a hackathon module and built user-interaction features and navigation across the application
-Top Team, X Factor Project Showcase (June 2026): recognized for creativity, innovation and effective use of AI-powered development tools
-3rd Place, College Hackathon <!-- EDIT: add the hackathon name and year here -->
-Participant, PYWEB Hackathon at KIET Group of Institutions (2–3 Dec 2023)
-<details> <summary><strong>Certifications</strong> (click to expand)</summary> <br/>
-Prompt Engineering for AI: 8-week internship credential, EduSkills Academy (Nov 2026)
-Design & Implementation of Human-Computer Interfaces: NPTEL, IIT Guwahati, 12-week course, Elite (Jul – Oct 2026)
-Enterprise Design Thinking Practitioner: IBM SkillsBuild (Jul 2026)
-AI Skills Passport: EY and Microsoft
-X Factor 21-Day AI Adoption Program (18 May – 11 June 2026)
-</details>
-<!-- ===================== LEARNING ===================== -->
-Currently Learning
+# Hi, I'm Nagaratnakar Mandadi 👋
 
-Spring Boot & Microservices (Eureka, API Gateway, OpenFeign) · Data Structures & Algorithms in Java · System Design Fundamentals · AWS / Cloud Deployment
+### Java Full Stack Developer | Backend Engineering | Spring Boot
 
-Exploring: Apache Kafka · Spring AI and Retrieval-Augmented Generation (RAG)
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%26+REST+API+Enthusiast;Building+Real-World+Applications;Exploring+Microservices+%26+AI](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Java+Full+Stack+Developer;Spring+Boot+%26+REST+API+Enthusiast;Building+Real-World+Applications;Exploring+Microservices+%26+AI)" alt="Typing SVG"/>
 
-<!-- GITHUB STATS: after you deploy your own github-readme-stats on Vercel, add a "GitHub Stats" section here and replace YOUR-VERCEL-URL: <img height="180" src="https://YOUR-VERCEL-URL/api?username=nagaratnakarmandadi&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats"/> <img height="180" src="https://YOUR-VERCEL-URL/api/top-langs/?username=nagaratnakarmandadi&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages"/> -->
-<!-- ===================== CONTACT ===================== -->
-Contact
+**B.Tech Student & Developer | 2027 Graduate**
 
-nagaratnakarmandadi@gmail.com  ·  LinkedIn  ·  Portfolio
+I am a Computer Science student specializing in AI & Data Science, passionate about building secure, scalable, and real-world software applications.
+
+I focus on Java, Spring Boot, Spring Security, REST APIs, React.js, and MySQL, with hands-on experience in backend development and full-stack application development.
+
+\<br/>
+
+\<a href="[https://my-portfolio-ten-phi-exl0etpy3z.vercel.app/](https://my-portfolio-ten-phi-exl0etpy3z.vercel.app/)">   \<img src="[https://img.shields.io/badge/Portfolio-Visit-0969DA?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0969DA?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/> \</a> \<a href="[https://linkedin.com/in/nagaratnakar-mandadi](https://linkedin.com/in/nagaratnakar-mandadi)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="mailto\:nagaratnakarmandadi\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
+
+\</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Pursuing B.Tech in Computer Science (AI & Data Science).
+- 🏫 Kakinada Institute of Engineering and Technology (KIET).
+- 📅 Expected Graduation: 2027.
+- 💻 Interested in Java Full Stack and Backend Development.
+- 🚀 Experienced in developing real-world application modules and collaborative projects.
+- 🌱 Currently exploring Spring Boot Microservices, Spring AI, RAG, Kafka, DSA, and System Design.
+- 🎯 Career Goal: Become a skilled Software Engineer at a leading product-based company or MNC.
+- 🏏 Fun Fact: Cricket lover who enjoys building real-world applications.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+\<p>   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/> \</p>
+
+### Backend Development
+
+\<p>   \<img src="[https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge\&logo=spring\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge\&logo=springsecurity\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge\&logo=hibernate\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/JDBC-4479A1?style=for-the-badge&logo=java&logoColor=white](https://img.shields.io/badge/JDBC-4479A1?style=for-the-badge\&logo=java\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/REST_APIs-0969DA?style=for-the-badge](https://img.shields.io/badge/REST_APIs-0969DA?style=for-the-badge)"/> \</p>
+
+### Frontend Development
+
+\<p>   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge\&logo=thymeleaf\&logoColor=white)"/> \</p>
+
+### Databases
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)"/>
+\</p>
+
+### Microservices & AI
+
+\<p>   \<img src="[https://img.shields.io/badge/Microservices-0969DA?style=for-the-badge](https://img.shields.io/badge/Microservices-0969DA?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/OpenFeign-6DB33F?style=for-the-badge](https://img.shields.io/badge/OpenFeign-6DB33F?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge\&logo=apachekafka\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge](https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge)"/> \</p>
+
+### Tools & Platforms
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge\&logo=apachemaven\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge\&logo=eclipseide\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. AlumniBridge – Alumni Engagement & Career Networking Platform
+
+**Tech Stack:** Java 21, Spring Boot, Spring Security, Spring Data JPA, Hibernate, Thymeleaf, MySQL, Docker.
+
+A full-stack alumni networking platform connecting students, alumni, and administrators through career opportunities and engagement features.
+
+**Key Features:**
+
+- Role-based authentication and authorization.
+- Alumni directory and job postings.
+- Job application tracking.
+- Resume upload and secure download.
+- Messaging and event management with RSVP.
+- Email verification and password recovery.
+- Security features including CSRF protection and password encryption.
+
+**Project Links:**
+
+[GitHub Repository](https://github.com/nagaratnakarmandadi/Alumni-Bridge) | [Live Demo](https://alumni-bridge-production.up.railway.app/)
+
+---
+
+### 2. RideSmart – Premium Bike Rental Application
+
+**Tech Stack:** Verify the complete stack in the repository before publishing.
+
+A bike rental application focused on providing a digital rental experience with customer and administrator workflows.
+
+**Project Links:**
+
+[GitHub Repository](https://github.com/nagaratnakarmandarmand/RideSmart.git)
+
+---
+
+### 3. HostelHub – Hostel and Resource Management System
+
+**Tech Stack:** React.js, Vite, Node.js, Express.js, MongoDB, Mongoose, JWT, bcrypt.
+
+A collaborative hostel management application developed during an internship as part of a five-member development team.
+
+**My Contribution – Allocation Management Module:**
+
+- Developed the allocation management module across frontend and backend.
+- Implemented pending allocation request workflows.
+- Developed vacated room management workflows.
+- Added All, Active, and Vacated filters.
+- Integrated the module with the existing application workflow.
+
+**Project Link:**
+
+[GitHub Repository](https://github.com/Bindusri2294/Hostel-and-resource-management-system)
+
+---
+
+### 4. DocuMind – AI-Powered PDF Question Answering System
+
+**Tech Stack:** Python, FastAPI, LangChain, FAISS, Cohere, Streamlit, PyPDF.
+
+A Retrieval-Augmented Generation (RAG) application designed to process PDF documents and answer user questions using their content.
+
+**Key Components:**
+
+- PDF document upload and processing.
+- Text extraction and document indexing.
+- Vector search using FAISS.
+- Embedding-based document retrieval.
+- Question answering using a language model.
+- FastAPI backend integration.
+
+**Project Link:** Add verified GitHub repository URL before publishing.
+
+---
+
+## 💼 Experience
+
+### RCTS – IIIT Hyderabad
+
+**Developer Experience**
+
+Worked on development activities involving application modules, user interaction features, and application navigation.
+
+**Junior Developer Intern – Dev Stack**
+
+- Contributed to a hackathon-related application module.
+- Developed user interaction features.
+- Worked on navigation and application integration.
+
+**Senior Developer designation:** Add only when officially confirmed as your current designation.
+
+---
+
+## 🏆 Achievements & Certifications
+
+- 🏆 Top Team – X Factor Project Showcase, June 2026.
+- 🥉 3rd Place – College Hackathon.
+- 💻 Participant – PYWEB Hackathon, KIET Group of Institutions.
+- 📜 Prompt Engineering for AI – EduSkills Academy.
+- 🎓 Design & Implementation of Human-Computer Interfaces – NPTEL, IIT Guwahati (Elite).
+- 🧠 Enterprise Design Thinking Practitioner – IBM SkillsBuild.
+- 🤖 AI Skills Passport – EY and Microsoft.
+- 🚀 X Factor 21-Day AI Adoption Program.
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Java and Spring Boot.
+- Spring Boot Microservices.
+- API Gateway, Eureka, and OpenFeign.
+- Spring AI and Retrieval-Augmented Generation (RAG).
+- Apache Kafka.
+- Data Structures & Algorithms.
+- System Design Fundamentals.
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=nagaratnakarmandadi&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=nagaratnakarmandadi\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics"/>
+
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nagaratnakarmandadi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=nagaratnakarmandadi\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Languages"/>
+
+\<br/>\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=nagaratnakarmandadi&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=nagaratnakarmandadi\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
+
+\</div>
+
+---
+
+## 🐍 Contribution Graph
+
+\<div align="center">
+
+\<!-- Activate after configuring the GitHub contribution snake workflow -->
+
+\<img src="[https://raw.githubusercontent.com/nagaratnakarmandadi/nagaratnakarmandadi/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/nagaratnakarmandadi/nagaratnakarmandadi/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake"/>
+
+\</div>
+
+---
+
+## 🤝 Connect With Me
+
+\<div align="center">
+
+\<a href="[https://github.com/nagaratnakarmandadi](https://github.com/nagaratnakarmandadi)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<a href="[https://linkedin.com/in/nagaratnakar-mandadi](https://linkedin.com/in/nagaratnakar-mandadi)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+
+\<a href="mailto\:nagaratnakarmandadi\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+
+\<a href="[https://my-portfolio-ten-phi-exl0etpy3z.vercel.app/](https://my-portfolio-ten-phi-exl0etpy3z.vercel.app/)">
+&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Visit-0969DA?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0969DA?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+\</a>
+
+\<br/>\<br/>
+
+**Thanks for visiting my profile!**
+
+*Building. Learning. Improving. Every Day.* 🚀
+
+\</div>
